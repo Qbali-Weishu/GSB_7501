@@ -1,0 +1,102 @@
+version: '3.8'
+
+services:
+  # SSH服务器1
+  ssh-server-1:
+    build: .
+    container_name: ssh-server-1
+    ports:
+      - "2221:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器2
+  ssh-server-2:
+    build: .
+    container_name: ssh-server-2
+    ports:
+      - "2222:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器3
+  ssh-server-3:
+    build: .
+    container_name: ssh-server-3
+    ports:
+      - "2223:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器4
+  ssh-server-4:
+    build: .
+    container_name: ssh-server-4
+    ports:
+      - "2224:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器5
+  ssh-server-5:
+    build: .
+    container_name: ssh-server-5
+    ports:
+      - "2225:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器6
+  ssh-server-6:
+    build: .
+    container_name: ssh-server-6
+    ports:
+      - "2226:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器7
+  ssh-server-7:
+    build: .
+    container_name: ssh-server-7
+    ports:
+      - "2227:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器8
+  ssh-server-8:
+    build: .
+    container_name: ssh-server-8
+    ports:
+      - "2228:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器9
+  ssh-server-9:
+    build: .
+    container_name: ssh-server-9
+    ports:
+      - "2229:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
+
+  # SSH服务器10
+  ssh-server-10:
+    build: .
+    container_name: ssh-server-10
+    ports:
+      - "2230:22"
+    volumes:
+      - ./ssh_keys/id_rsa.pub:/root/.ssh/authorized_keys:ro
+    restart: unless-stopped
